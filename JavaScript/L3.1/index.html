@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript overview</title>
+</head>
+<body>
+    <h1 id="greeting"></h1>
+    
+    <input type="button" value="click me" id="btn1" onclick="greeting('Hello class')"/>
+    <input type="button" onclick="greetme();" value="greet me"/>
+    <button id="btn2" onclick="console.log('Hello again...')">Greet</button>
+    <button id="btn3" onclick="message();">Greet me</button>
+    <button id="btn4" onclick="document.getElementById('greeting').innerHTML='Hello from button 4';">Hello</button>
+    <script>
+        function greeting() {
+            alert('Hello everyone from function');
+            console.log ('Hello everyone from function');
+            document.getElementById("greeting").innerHTML ="Hello everyone from function";
+        }
+        function greetme() {
+            document.getElementById("greeting").innerHTML ="Hello Benedict";
+        }
+    </script>
+    <script src="index.js"></script>
+</body>
+</html>
