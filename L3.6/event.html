@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event example</title>
+</head>
+<body>
+    <h2>Event in Js</h2>
+    <button id="btn" onclick="clickme()" onmouseover="onMouseOver()">Click me</button>
+    <script>
+        function clickme() {
+            alert("Button clicked!");
+        }
+
+        function onMouseOver() {
+            console.log("Mouse is over the button!");
+        }
+        
+        function clickmeagain() {
+            console.log("You click a button again...");
+        }
+
+        let mybtn = document.getElementById("btn");
+
+        mybtn.addEventListener('click', clickme); 
+        mybtn.addEventListener('click', clickmeagain);
+
+    </script>
+</body>
+</html>
